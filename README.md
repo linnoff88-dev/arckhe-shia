@@ -212,8 +212,8 @@ DiagnêÂ³stico, estratêÂ©gia e escala de negêÂ³cios
 # Clone o repositêÂ³rio
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 git clone https://github.com/linnoff88-dev/SHIA.git
@@ -232,7 +232,7 @@ xdg-open curso/index.html  # Linux
 ## ê°Å¸âÂ Estrutura do Projeto
 
 ```
-SHIA/
+arckhe-shia/
 ê¢âÅê¢ââ¬ê¢ââ¬ ê°Å¸ââ README.md              # Este arquivo
 ê¢âÅê¢ââ¬ê¢ââ¬ ê°Å¸âÂ curso/                 # PêÂ¡ginas do curso
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ index.html           # PêÂ¡gina inicial
@@ -314,6 +314,6 @@ Este projeto estêÂ¡ sob a licenêÂ§a MIT. Veja o arquivo [LICENSE](LICE
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
