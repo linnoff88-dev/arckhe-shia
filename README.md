@@ -129,7 +129,7 @@ Diagnóstico, estratégia e escala de negócios
 |---|--------|------|
 | 1 | A Nova Definição de Artista | Redefinir o papel do artista na era digital |
 | 2 | Traduzindo Intenção em Prompts | Comunicar ideias criativas para a IA |
-| 3 | Criação Multimídia Sem Barreiras | Produzir música, carckhe e arte |
+| 3 | Criação Multimídia Sem Barreiras | Produzir música, cinema e arte |
 | 4 | Desenvolvendo um Estilo Único | Criar identidade visual consistente |
 | 5 | Narrativas Visuais e Storytelling | Contar histórias através de imagens |
 | 6 | Ferramentas Avançadas de Geração | Dominar ferramentas profissionais |
